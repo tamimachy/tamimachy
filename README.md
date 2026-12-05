@@ -20,6 +20,8 @@
 - 🌱 Interested in AI/ML and pursuing an **MSc abroad**
 - 🔎 Open to **Junior / Trainee C# & ASP.NET Core Developer** roles in Chattogram or remote
 
+I'm passionate about software development, with a focus on C# and .NET technologies. I have hands-on experience building web applications using ASP.NET Core, Web API, Entity Framework Core, and SQL Server. I enjoy solving problems, learning new technologies, and building practical projects that improve my development skills. My goal is to grow as a **Software Engineer** and build reliable, real-world applications.
+
 ---
 
 ## 🛠️ Tech Stack
